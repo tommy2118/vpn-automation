@@ -1,0 +1,24 @@
+# Claude Code configuration
+.claude/settings.local.json
+
+# Log files (keep directory, ignore contents)
+logs/*.log
+logs/*.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# macOS system files
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
